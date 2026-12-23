@@ -1,8 +1,8 @@
 # HELPER
 
-<a href="https://rovsh44-glitch.github.io/Helper/topology/"><img src="media/topology_preview.png" alt="HELPER runtime topology — isometric code city of the repository: 3 109 tracked files as columns, real project-reference edges and animated flows" width="100%"></a>
+<a href="https://rovsh44-glitch.github.io/Helper/topology/"><img src="media/topology_preview.png" alt="HELPER runtime topology — isometric code city of the repository: 3 380 tracked files as columns, real project-reference edges and animated flows" width="100%"></a>
 
-**[Open the interactive topology →](https://rovsh44-glitch.github.io/Helper/topology/)** — an isometric map of the whole HELPER codebase: every module (24 .NET projects — 15 src + 9 test, React UI, scripts, docs, eval) as a block, every tracked file as a column (height = size, colour = type), the real `ProjectReference` graph between projects, and animated payload flows along the real chains (chat turn → API → runtime → knowledge, local retrieval, web research, ingest, eval harness). Click a module to drill down; click a file to see what it imports and what imports it (file-level graph from C# type references and TS imports); filter modules, edge kinds and file types; the findings panel explains each architecture check (dependency cycles, layer inversions, fan-in/out, size concentration) with its rule and evidence instead of a score. the same page inside a running HELPER instance overlays live metrics (requests, turn stages, retrieval, model pool, persistence). Naming policy (explicit chronology): before 2026-08-19 file names were hidden in the public build; since 2026-08-19 it carries real file names for code, tests, scripts, frontend and CI (structural transparency: structure is public, content is not; docs/eval stay anonymous), a third-party package manifest, a structural test→production map and an explicit "what this proves / does not prove" block — see `docs/repository-scope.md`.
+**[Open the interactive topology →](https://rovsh44-glitch.github.io/Helper/topology/)** — an isometric map of the whole HELPER codebase: every module (24 .NET projects — 15 src + 9 test, React UI, scripts, docs, eval) as a block, every tracked file as a column (height = size, colour = type), the real `ProjectReference` graph between projects, and animated payload flows along the real chains (chat turn → API → runtime → knowledge, local retrieval, web research, ingest, eval harness). Click a module to drill down; click a file to see what it imports and what imports it (file-level graph from C# type references and TS imports); filter modules, edge kinds and file types; the findings panel explains each architecture check (dependency cycles, layer inversions, fan-in/out, size concentration) with its rule and evidence instead of a score. The same page inside a running HELPER instance overlays live metrics (requests, turn stages, retrieval, model pool, persistence). Naming policy (explicit chronology): before 2026-08-19 file names were hidden in the public build; since 2026-08-19 it carries real file names for code, tests, scripts, frontend and CI (structural transparency: structure is public, content is not; docs/eval stay anonymous), a third-party package manifest, a structural test→production map and an explicit "what this proves / does not prove" block — see `docs/repository-scope.md`.
 
 **Machine-readable export:** the full structural snapshot is published as [`docs/topology/topology.json`](docs/topology/topology.json) (~300 KB) with a provenance block — private-core commit SHA, generator version (`topology-gen v8`), generation timestamp, tracked-file count and the public-names scope — so the topology can be audited, diffed and re-visualised outside this page.
 
@@ -39,6 +39,12 @@ Start here:
 - [Use cases](docs/use-cases.md)
 - [Repository scope](docs/repository-scope.md)
 - [Public release checklist](docs/public-release-checklist.md)
+- [Public status 2026-12-23](docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md) (current)
+- [Release notes 2026-12-23](docs/release-notes-2026-12-23.md)
+- [Behavior-proof bundles](docs/proof/README.md)
+
+Earlier notes, kept as history:
+
 - [Release notes 2026-08-19](docs/release-notes-2026-08-19.md)
 - [Public status 2026-08-19](docs/public/HELPER_PUBLIC_STATUS_2026-08-19.md)
 - [Release notes 2026-04-18](docs/release-notes-2026-04-18.md)
@@ -54,9 +60,12 @@ Trust and contact:
 
 Sanitized public proof bundles are published separately from this showcase repository.
 
-Current public proof repo:
+Public proof repos (both frozen in 2026 and kept as historical evidence, not as current parity proof):
 
 - `https://github.com/rovsh44-glitch/helper-web-reliability-50-proof`
+- `https://github.com/rovsh44-glitch/helper-proof-bundle-lfl20`
+
+Five small behavior-proof bundles for single runtime chains also live in this repository under [`docs/proof/`](docs/proof/README.md).
 
 This split is deliberate:
 
@@ -66,10 +75,14 @@ This split is deliberate:
 
 ## Honest Status
 
+As of 2026-12-23:
+
 - release baseline: `PASS`
 - parity claim: `not proven`
-- blind human evaluation: `not complete`
-- counted long-window parity: `not complete`
+- blind human evaluation: `not complete` (no authoritative reviewer round exists yet)
+- counted daily parity window: `running since 2026-08-20, not certified` — 51 counted daily snapshots collected, so the 14-day count is met, but the certification verdict is still `NO-GO` for one reason: the blind human evaluation is not authoritative
+
+Details and the limits of these numbers are in the [public status note](docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md).
 
 Public claims from this repository should stay within those limits unless a separately published proof bundle demonstrates more.
 

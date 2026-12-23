@@ -43,7 +43,7 @@ Main flow:
 
 ## Knowledge Layer (public overview)
 
-The local library is the primary evidence surface. It is organised as subject domains (science, medicine, humanities, engineering, Russian and English reference works; about 33 domains, on the order of 900k indexed passages) stored in a local vector store, with per-format parsers (PDF, EPUB, FB2, DOCX, Markdown, CHM, HTML; OCR/vision for scans) and an encyclopedia-aware chunker for reference works.
+The local library is the primary evidence surface. It is organised as subject domains (science, medicine, humanities, engineering, Russian and English reference works; 43 domain collections and about 1.07 million indexed passages as of 2026-12-23) stored in a local vector store, with per-format parsers (PDF, EPUB, FB2, DOCX, Markdown, CHM, HTML; OCR/vision for scans) and an encyclopedia-aware chunker for reference works.
 
 Retrieval lanes:
 
@@ -67,10 +67,7 @@ Code and canonical docs stay in the repository. Runtime data, auth material, log
 Canonical transport/config naming uses `Helper:*`, `/api/helper/*`, and `/hubs/helper`.
 Legacy compatibility aliases are time-bound and deprecated.
 
-The solution view intentionally includes the full primary runtime graph, and the framework split is deliberate:
-
-1. production runtime and API stay on `net8.0`
-2. runtime slice and selected verification surfaces stay on `net9.0`
+The solution view intentionally includes the full primary runtime graph. All 24 projects (15 production, 9 test) build for one target framework, `net10.0`, set in a single shared build property; the earlier `net8.0` / `net9.0` split was retired in November 2026, when the production runtime moved to .NET 10.
 
 ## Public Boundary
 
