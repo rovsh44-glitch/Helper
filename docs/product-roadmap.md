@@ -7,12 +7,14 @@ This roadmap is intentionally honest. It lists the next meaningful work, not a m
 - keep the published public showcase honest and current
 - expand public-safe proof surfaces without widening the disclosure boundary
 - keep release-baseline truth current
-- keep the counted parity-daily window running (started 2026-08-20; the day count is met, the verdict is still `NO-GO`)
+- keep the counted parity-daily window running (started 2026-08-20; the count of dates is met, the verdict is still `NO-GO`)
 
 ## Next
 
 - harden and publish a public-safe runnable runtime-review slice
-- collect a real blinded reviewer corpus — the one remaining reason for the `NO-GO` verdict
+- collect a real blinded reviewer corpus — one of the reasons for the `NO-GO` verdict
+- separate the measurements that the daily snapshot currently merges: time to first token and full answer time, citation precision and citation coverage, and helpfulness with no votes
+- add a content criterion to the scenario grader, which today checks formal signals only
 
 ## After That
 

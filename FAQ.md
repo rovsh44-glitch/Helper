@@ -14,7 +14,7 @@ No. Tooling exists and a new blind round is being prepared, but no authoritative
 
 ## Is the `14-day` parity window complete?
 
-Not as a certified result. The counted daily window started on 2026-08-20, and by 2026-12-23 it had collected 51 counted daily snapshots, which is more than the 14 the window needs. The certification verdict is still `NO-GO` for one reason: the blind human evaluation is not authoritative. Until that changes, the window does not support a parity claim. See `docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md`.
+Not as a certified result. The counted daily window started on 2026-08-20, and by 2026-12-23 it had collected 51 counted daily snapshots, which is more than the 14 dates the window needs. The certification verdict is still `NO-GO`. The blind human evaluation is not authoritative, and over the latest 14 counted dates the protocol thresholds for latency, helpfulness and citation precision are not met; citation coverage missed its threshold on one date. Two of these are measurement gaps rather than measured results: both latency fields carry the full answer time, and helpfulness has no votes and is recorded as zero. The window does not support a parity claim. See `docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md`.
 
 ## Is this repository meant to be pushed public as-is?
 

@@ -80,7 +80,7 @@ As of 2026-12-23:
 - release baseline: `PASS`
 - parity claim: `not proven`
 - blind human evaluation: `not complete` (no authoritative reviewer round exists yet)
-- counted daily parity window: `running since 2026-08-20, not certified` — 51 counted daily snapshots collected, so the 14-day count is met, but the certification verdict is still `NO-GO` for one reason: the blind human evaluation is not authoritative
+- counted daily parity window: `running since 2026-08-20, not certified` — 51 counted daily snapshots collected, so the count of 14 dates is met, but the certification verdict is `NO-GO`: the blind human evaluation is not authoritative, and over the latest 14 counted dates the protocol thresholds for latency, helpfulness and citation precision are not met
 
 Details and the limits of these numbers are in the [public status note](docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md).
 

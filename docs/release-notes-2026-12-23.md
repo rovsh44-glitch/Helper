@@ -15,6 +15,10 @@ This update brings the public showcase back in line with the private core after 
   - `README.md` and `docs/one-pager.md` described the window as simply "not complete"; they now say what is met (the day count) and what is not (certification).
   - `README.md` now links the behavior-proof bundles in `docs/proof/` and lists both public proof repos.
 
+## Correction (same day)
+
+The first version of this update said the certification verdict was `NO-GO` for one reason. Recomputing the certification on the current snapshots gives six: the blind human evaluation and five protocol thresholds (two for latency, then helpfulness, citation precision and citation coverage). `README.md`, `FAQ.md`, `docs/one-pager.md`, `docs/product-roadmap.md` and the status note are corrected, and the status note now lists each reason.
+
 ## Not Included
 
 - Runtime code, tests, operator scripts, evaluation corpora and internal audit records stay in the private core.
