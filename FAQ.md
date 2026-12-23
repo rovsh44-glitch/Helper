@@ -10,11 +10,11 @@ No. The current repository does not honestly support that claim. Canonical parit
 
 ## Is blind human evaluation complete?
 
-No. Tooling exists, but the current authoritative blind reviewer corpus is not complete yet.
+No. Tooling exists and a new blind round is being prepared, but no authoritative blind reviewer corpus exists yet.
 
 ## Is the `14-day` parity window complete?
 
-No. The counted window has not started yet.
+Not as a certified result. The counted daily window started on 2026-08-20, and by 2026-12-23 it had collected 51 counted daily snapshots, which is more than the 14 the window needs. The certification verdict is still `NO-GO` for one reason: the blind human evaluation is not authoritative. Until that changes, the window does not support a parity claim. See `docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md`.
 
 ## Is this repository meant to be pushed public as-is?
 
@@ -42,5 +42,7 @@ Start with:
 Use:
 
 - `README.md`
+- `docs/public/HELPER_PUBLIC_STATUS_2026-12-23.md`
 - `docs/repository-scope.md`
+- `docs/proof/README.md`
 - `https://github.com/rovsh44-glitch/helper-web-reliability-50-proof`

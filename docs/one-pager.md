@@ -20,7 +20,7 @@ HELPER is a local-first product shell for research, planning, generation, and op
 
 - human-level parity
 - an authoritative completed blind human-eval round
-- a completed counted `14-day` parity window
+- a certified counted `14-day` parity window (the daily window has been running since 2026-08-20 and has enough counted days, but its verdict stays `NO-GO` until the blind human evaluation is authoritative)
 
 ## Why It Matters
 

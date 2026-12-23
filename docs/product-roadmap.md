@@ -7,15 +7,15 @@ This roadmap is intentionally honest. It lists the next meaningful work, not a m
 - keep the published public showcase honest and current
 - expand public-safe proof surfaces without widening the disclosure boundary
 - keep release-baseline truth current
+- keep the counted parity-daily window running (started 2026-08-20; the day count is met, the verdict is still `NO-GO`)
 
 ## Next
 
 - harden and publish a public-safe runnable runtime-review slice
-- collect a real blinded reviewer corpus
+- collect a real blinded reviewer corpus — the one remaining reason for the `NO-GO` verdict
 
 ## After That
 
-- start the counted parity-daily window
 - finalize a claim-eligible parity evidence bundle
 - open a fresh certification day-01 after freeze conditions are satisfied
 

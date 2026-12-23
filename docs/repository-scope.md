@@ -50,9 +50,10 @@ Proof bundles are published separately when they are:
 3. checksummed
 4. accompanied by a manifest and release notes
 
-Current public proof repo:
+Public proof repos (frozen, historical evidence):
 
 - `https://github.com/rovsh44-glitch/helper-web-reliability-50-proof`
+- `https://github.com/rovsh44-glitch/helper-proof-bundle-lfl20`
 
 ## Boundary Rule
 
@@ -77,3 +78,11 @@ This is acknowledged deliberately rather than hidden or rewritten:
   use, copy, modify, or redistribute it.
 - Independent reviewers may use the snapshot as a provenance anchor for the published topology (the
   April project set and growth trajectory are consistent with the current snapshots).
+
+## Publication Model Reconfirmed (2026-12-23)
+
+The model above was reviewed again on 2026-12-23 and stays as it is: the core remains private, this
+repository remains the public showcase, and proof bundles are published separately. No source snapshot
+has been published since April 2026, so the April snapshot is now more than eight months behind the
+current core. Whether a newer sanitized snapshot is ever published is a separate decision that has not
+been taken.
