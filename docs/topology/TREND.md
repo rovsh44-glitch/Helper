@@ -13,5 +13,6 @@ where the absolute count differs slightly from the on-page figure.
 | 2026-08-31 06:31 UTC | `06c479a30f07` | 3005 | 63 | 8210 | 19 | 318 | 372 |
 | 2026-10-24 06:31 UTC | `d9954c608b93` | 3109 | 63 | 8513 | 21 | 290 | 348 |
 | 2026-12-23 08:24 UTC | `ce040c3ddc05` | 3380 | 63 | 9037 | 24 | 243 | 308 |
+| 2026-12-26 06:52 UTC | `7a25e7d370ac` | 3413 | 63 | 9081 | 24 | 243 | 308 |
 
-Latest vs first: files 2917 -> 3380, SCC groups 18 -> 24, files in cycles 359 -> 308.
+Latest vs first: files 2917 -> 3413, SCC groups 18 -> 24, files in cycles 359 -> 308.

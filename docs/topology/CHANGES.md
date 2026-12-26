@@ -1,110 +1,42 @@
 # Topology drift
 
-`d9954c60` (2026-10-24 06:31 UTC) → `ce040c3d` (2026-12-23 08:24 UTC)
+`ce040c3d` (2026-12-23 08:24 UTC) → `7a25e7d3` (2026-12-26 06:52 UTC)
 
 | Metric | Prev | Curr | Δ |
 |---|---:|---:|---:|
-| Tracked files | 3109 | 3380 | 271 |
+| Tracked files | 3380 | 3413 | 33 |
 | Project edges | 63 | 63 | 0 |
-| File-graph edges | 8513 | 9037 | 524 |
+| File-graph edges | 9037 | 9081 | 44 |
 
 ## Added files (named buckets only)
-- `AGENTS.md`
-- `scripts/check_scc_budget.ps1`
-- `scripts/check_sealed_eval_leak.ps1`
-- `scripts/common/EvalInfraInterruption.ps1`
-- `scripts/common/HelperBuildOutput.ps1`
-- `scripts/common/ParityDayDiagnostics.ps1`
-- `scripts/config/sealed_eval_leak_hashes.json`
-- `scripts/ops/qdrant_backup_snapshots.ps1`
-- `scripts/run_storage_backup_restore_drill.ps1`
-- `scripts/selftest_parity_day_diagnostics.ps1`
-- `src/Helper.Api/Conversation/Audit/PostTurnAuditCritiqueSanityPolicy.cs`
-- `src/Helper.Api/Conversation/Audit/PostTurnAuditFailureClassifier.cs`
-- `src/Helper.Api/Conversation/Audit/PostTurnAuditLivenessGate.cs`
-- `src/Helper.Api/Conversation/Audit/PostTurnAuditQueue.cs`
-- `src/Helper.Api/Conversation/Audit/PostTurnAuditWorker.cs`
-- `src/Helper.Api/Conversation/Audit/PostTurnDeterministicAuditFallbackPolicy.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkResponseAssessmentWriter.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkResponseFormatter.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkResponseFormatterFactory.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkResponseSectionRenderer.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkResponseStructurePolicy.cs`
-- `src/Helper.Api/Conversation/Benchmark/BenchmarkTopicalBodyExtractor.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalCorpusCoverageContracts.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalCorpusCoverageReportService.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalCorpusCoverageReportWriter.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalCorpusCoverageRubricLoader.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalQualityScorer.cs`
-- `src/Helper.Api/Conversation/Benchmark/EvalRunnerV2.cs`
-- `src/Helper.Api/Conversation/Benchmark/LocalFirstBenchmarkPolicy.cs`
-- `src/Helper.Api/Conversation/Benchmark/LocalLibraryLearningEvalCaseGenerator.cs`
-- `src/Helper.Api/Conversation/Benchmark/ReasoningAwareRetrievalPolicy.cs`
-- `src/Helper.Api/Conversation/Benchmark/RetrievalChunkTopicalFitInspector.cs`
-- `src/Helper.Api/Conversation/Benchmark/RetrievalSourceDiversityInspector.cs`
-- `src/Helper.Api/Conversation/Clarify/AmbiguityDetection.cs`
-- `src/Helper.Api/Conversation/Clarify/ClarificationQualityContracts.cs`
-- `src/Helper.Api/Conversation/Clarify/ClarificationQualityPolicy.cs`
-- `src/Helper.Api/Conversation/Clarify/ClarificationReplyResolver.cs`
-- `src/Helper.Api/Conversation/Clarify/PendingClarificationTurnApplier.cs`
-- `src/Helper.Api/Conversation/Epistemic/AnswerFloorPolicy.cs`
-- `src/Helper.Api/Conversation/Grounding/BenchmarkComposedResponseGroundingRefresher.cs`
-- … and 279 more
-
-## Removed files
-- `src/Helper.Api/Conversation/AcceptedAnswerArchiveStore.cs`
-- `src/Helper.Api/Conversation/AcceptedAnswerLearningContracts.cs`
-- `src/Helper.Api/Conversation/AcceptedAnswerLearningStore.cs`
-- `src/Helper.Api/Conversation/AcceptedAnswerPathRedactor.cs`
-- `src/Helper.Api/Conversation/AcceptedAnswerPreferenceExampleBuilder.cs`
-- `src/Helper.Api/Conversation/AmbiguityDetection.cs`
-- `src/Helper.Api/Conversation/Analysis/JsonObjectExtractor.cs`
-- `src/Helper.Api/Conversation/AnalysisConfidenceOutcomeStore.cs`
-- `src/Helper.Api/Conversation/AnswerShapePolicy.cs`
-- `src/Helper.Api/Conversation/AssistantUserFacingTextPolicy.cs`
-- `src/Helper.Api/Conversation/BenchmarkComposedResponseGroundingRefresher.cs`
-- `src/Helper.Api/Conversation/BenchmarkDraftQualityPolicy.cs`
-- `src/Helper.Api/Conversation/BenchmarkEvidenceFallbackSummaryBuilder.cs`
-- `src/Helper.Api/Conversation/BenchmarkReportComposer.cs`
-- `src/Helper.Api/Conversation/BenchmarkResponseAssessmentWriter.cs`
-- `src/Helper.Api/Conversation/BenchmarkResponseFormatter.cs`
-- `src/Helper.Api/Conversation/BenchmarkResponseFormatterFactory.cs`
-- `src/Helper.Api/Conversation/BenchmarkResponseSectionRenderer.cs`
-- `src/Helper.Api/Conversation/BenchmarkResponseStructurePolicy.cs`
-- `src/Helper.Api/Conversation/BenchmarkTopicalBodyExtractor.cs`
-- `src/Helper.Api/Conversation/BlockedResponseMessagePolicy.cs`
-- `src/Helper.Api/Conversation/CasualDialogueIntentPolicy.cs`
-- `src/Helper.Api/Conversation/CasualDialogueResponseRenderer.cs`
-- `src/Helper.Api/Conversation/ChatPromptFormatter.cs`
-- `src/Helper.Api/Conversation/ChatStreamResumeHelper.cs`
-- `src/Helper.Api/Conversation/ChatTurnAnswerService.cs`
-- `src/Helper.Api/Conversation/ChatTurnCouncilLane.cs`
-- `src/Helper.Api/Conversation/ChatTurnCritic.cs`
-- `src/Helper.Api/Conversation/ChatTurnExecutionSupport.cs`
-- `src/Helper.Api/Conversation/ChatTurnExecutor.cs`
-- `src/Helper.Api/Conversation/ChatTurnExecutorDependencyFactory.cs`
-- `src/Helper.Api/Conversation/ChatTurnFinalizer.cs`
-- `src/Helper.Api/Conversation/ChatTurnImmediateService.cs`
-- `src/Helper.Api/Conversation/ChatTurnPlanner.cs`
-- `src/Helper.Api/Conversation/CitationGroundingService.cs`
-- `src/Helper.Api/Conversation/CitationLabelNormalizer.cs`
-- `src/Helper.Api/Conversation/CitationLineageStore.cs`
-- `src/Helper.Api/Conversation/CitationProjectionService.cs`
-- `src/Helper.Api/Conversation/CitationQuotePolicy.cs`
-- `src/Helper.Api/Conversation/ClaimAbstractionMetric.cs`
+- `scripts/check_env_registration_ratchet.ps1`
+- `scripts/common/ParityContentCheck.ps1`
+- `scripts/common/ParityDayProvenance.ps1`
+- `scripts/common/ParityProtocolV2.ps1`
+- `scripts/common/ParitySourceCoverage.ps1`
+- `scripts/common/ParityStreamProbe.ps1`
+- `scripts/common/ParityUnrunFamilies.ps1`
+- `scripts/env_registration_baseline.json`
+- `scripts/ops/qdrant_restore_drill.ps1`
+- `scripts/refresh_parity_certification_chain.ps1`
+- `scripts/run_parity_stream_probe.ps1`
+- `src/Helper.Api/Backend/Application/StreamClarificationTurnStages.cs`
+- `test/Helper.Runtime.Tests/EnvRegistrationRatchetScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityCertificationChainScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityContentCheckScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityDayProvenanceScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityProtocolV2ScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParitySourceCoverageScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityStreamProbeScriptTests.cs`
+- `test/Helper.Runtime.Tests/ParityUnrunFamiliesScriptTests.cs`
+- `test/Helper.Runtime.Tests/QdrantBackupSnapshotsScriptTests.cs`
+- `test/Helper.Runtime.Tests/StreamClarificationTurnTests.cs`
 
 ## Module file-count shifts
 | Module | Δ files |
 |---|---:|
-| `doc` | +132 |
-| `test/Helper.Runtime.Tests` | +62 |
-| `eval` | +24 |
-| `src/Helper.Runtime.Core` | +19 |
-| `src/Helper.Runtime` | +12 |
-| `scripts` | +9 |
-| `src/Helper.Api` | +7 |
-| `src/Helper.Conversation.Engine.Contracts` | +2 |
-| `test` | +1 |
-| `(root)` | +1 |
-| `src/Helper.RuntimeLogSemantics` | +1 |
-| `src/Helper.Runtime.Knowledge` | +1 |
+| `scripts` | +11 |
+| `test/Helper.Runtime.Tests` | +10 |
+| `doc` | +10 |
+| `eval` | +1 |
+| `src/Helper.Api` | +1 |
